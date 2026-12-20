@@ -1,0 +1,20 @@
+{
+  "source": "openFDA Cosmetic Adverse Events bulk JSON",
+  "source_url": "https://open.fda.gov/apis/cosmetic/event/download/",
+  "source_last_updated": "2026-12-16",
+  "raw_records": 85511,
+  "unique_case_records": 85511,
+  "duplicate_report_ids": 0,
+  "invalid_initial_received_dates": 0,
+  "date_min": "2001-08-09",
+  "date_max": "2025-08-29",
+  "powder_name_cases": 71583,
+  "powder_name_share": 0.83712,
+  "limitations": [
+    "Spontaneous reports do not establish causal attribution.",
+    "No denominator: counts cannot become incidence or safety risk rates.",
+    "Powder-name flag is keyword-based and includes non-talc powders.",
+    "A report may list multiple suspect products and multiple reaction categories.",
+    "Reporting laws, reporting volume, and public attention change over time."
+  ]
+}
